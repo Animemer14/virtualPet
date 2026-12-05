@@ -1,1 +1,0 @@
-I made this virtual pet class, my github handle is @animemer14. It requires the random and time libraries. enjoy
